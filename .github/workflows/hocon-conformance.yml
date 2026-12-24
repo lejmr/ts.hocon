@@ -5,7 +5,7 @@ name: HOCON conformance
 # it. It only measures: a failing case does not fail the job.
 on:
   push:
-    branches: [develop]
+    branches: [develop, conformance-badge]
   pull_request:
 
 permissions:
